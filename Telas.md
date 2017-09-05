@@ -1,0 +1,6 @@
+![](https://github.com/Thiagothqs/MyCRM/blob/master/MyCRM/Cadastrar%20Atendente.jpg)
+![](https://github.com/Thiagothqs/MyCRM/blob/master/MyCRM/Diagrama%20de%20Caso%20de%20Uso%20-%20MyCRM.jpg)
+![](https://github.com/Thiagothqs/MyCRM/blob/master/MyCRM/Tela_Principal.jpg)
+![](https://github.com/Thiagothqs/MyCRM/blob/master/MyCRM/cadastrocliente.jpg)
+![](https://github.com/Thiagothqs/MyCRM/blob/master/MyCRM/cadastrodeservicodemanutencao.jpg)
+![](https://github.com/Thiagothqs/MyCRM/blob/master/MyCRM/rodrigoWEB.jpg)
